@@ -20,4 +20,5 @@ Simply click a symbol to hear the sound it represents.
 
 ## License
 
-MIT
+GNU General Public License v3.0
+
