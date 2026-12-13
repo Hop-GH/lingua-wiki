@@ -20,4 +20,4 @@ Klik på et symbol for at høre den lyd, som symbolet repræsenterer.
 
 ### Licens
 
-MIT
+GNU General Public License v3.0
